@@ -17,19 +17,49 @@
         </h1>
         <div>
           <button
-            id="mobile-open-button"
+            id="hamburger-button"
             type="button"
-            class="text-3xl sm:hidden"
+            class="text-3xl md:hidden"
             aria-label="Open mobile menu"
+            aria-controls="mobile-menu"
           >
             &#9776;
           </button>
-          <nav class="hidden space-x-8 text-xl sm:block" aria-label="main">
+          <nav class="hidden space-x-8 text-xl md:block" aria-label="main">
             <a href="#rockets" class="hover:opacity-90">Our Rockets</a>
             <a href="#testimonials" class="hover:opacity-90">Testimonials</a>
             <a href="#contact" class="hover:opacity-90">Contact Us</a>
           </nav>
         </div>
+      </section>
+
+      <section
+        id="mobile-menu"
+        class="open-menu absolute hidden w-full origin-top flex-col bg-black text-5xl md:hidden"
+      >
+        <nav
+          class="flex min-h-screen flex-col items-center py-8"
+          aria-label="Mobile"
+        >
+          <a href="#hero" class="w-full py-6 text-center hover:opacity-90"
+            >Home</a
+          >
+          <a href="#rockets" class="w-full py-6 text-center hover:opacity-90">
+            Our Rockets
+          </a>
+          <a
+            href="#testimonials"
+            class="w-full py-6 text-center hover:opacity-90"
+          >
+            Testimonials
+          </a>
+          <a href="#contact" class="w-full py-6 text-center hover:opacity-90">
+            Contact Us
+          </a>
+          <a href="#footer" class="w-full py-6 text-center hover:opacity-90"
+            >Legal</a
+          >
+        </nav>
       </section>
     </header>
 
